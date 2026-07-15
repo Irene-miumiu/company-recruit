@@ -21,3 +21,4 @@
 ### 投递方式
 简历+你的GitHub项目链接发送至：hr@chinafbdc.com
 邮件标题：GitHub应聘-机器学习科学家-姓名
+
